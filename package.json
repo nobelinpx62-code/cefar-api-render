@@ -1,0 +1,13 @@
+{
+  "name": "cefarcloud-api-render",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Servidor Node.js do CefarCloud (API + WebDAV) para Render",
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "scripts": {
+    "start": "node server.js"
+  }
+}
